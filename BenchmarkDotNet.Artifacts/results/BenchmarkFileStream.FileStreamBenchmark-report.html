@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8' />
+<title>BenchmarkFileStream.FileStreamBenchmark-20260107-191112</title>
+
+<style type="text/css">
+	table { border-collapse: collapse; display: block; width: 100%; overflow: auto; }
+	td, th { padding: 6px 13px; border: 1px solid #ddd; text-align: right; }
+	tr { background-color: #fff; border-top: 1px solid #ccc; }
+	tr:nth-child(even) { background: #f8f8f8; }
+</style>
+</head>
+<body>
+<pre><code>
+BenchmarkDotNet v0.15.8, Windows 11 (10.0.22631.6345/23H2/2023Update/SunValley3)
+Intel Xeon W-11955M CPU 2.60GHz (Max: 2.61GHz), 1 CPU, 16 logical and 8 physical cores
+.NET SDK 10.0.101
+  [Host]     : .NET 10.0.1 (10.0.1, 10.0.125.57005), X64 RyuJIT x86-64-v4
+  DefaultJob : .NET 10.0.1 (10.0.1, 10.0.125.57005), X64 RyuJIT x86-64-v4
+</code></pre>
+<pre><code></code></pre>
+
+<table>
+<thead><tr><th>Method                                   </th><th>Mean</th><th>Error</th><th>StdDev</th><th>Gen0</th><th>Completed Work Items</th><th>Lock Contentions</th><th>Gen1</th><th>Gen2</th><th>Allocated</th>
+</tr>
+</thead><tbody><tr><td>&#39;Open stream, check size, read data&#39;</td><td>593.4 &mu;s</td><td>7.33 &mu;s</td><td>6.49 &mu;s</td><td>333.0078</td><td>-</td><td>-</td><td>333.0078</td><td>333.0078</td><td>1 MB</td>
+</tr><tr><td>&#39;Open, check size, close, then reopen and read&#39;</td><td>729.3 &mu;s</td><td>12.47 &mu;s</td><td>12.25 &mu;s</td><td>333.0078</td><td>-</td><td>-</td><td>333.0078</td><td>333.0078</td><td>1 MB</td>
+</tr></tbody></table>
+</body>
+</html>

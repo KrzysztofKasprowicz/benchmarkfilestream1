@@ -1,0 +1,304 @@
+// Validating benchmarks:
+// ***** BenchmarkRunner: Start   *****
+// ***** Found 2 benchmark(s) in total *****
+// ***** Building 1 exe(s) in Parallel: Start   *****
+// start dotnet  restore --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true /p:ArtifactsPath="C:\Users\kasprowk\Repos\tests\benchmarkfilestream1\bin\Release\net10.0\BenchmarkFileStream-DefaultJob-1/" /p:OutDir="C:\Users\kasprowk\Repos\tests\benchmarkfilestream1\bin\Release\net10.0\BenchmarkFileStream-DefaultJob-1\bin\Release\net10.0/" /p:OutputPath="C:\Users\kasprowk\Repos\tests\benchmarkfilestream1\bin\Release\net10.0\BenchmarkFileStream-DefaultJob-1\bin\Release\net10.0/" /p:PublishDir="C:\Users\kasprowk\Repos\tests\benchmarkfilestream1\bin\Release\net10.0\BenchmarkFileStream-DefaultJob-1\publish/" in C:\Users\kasprowk\Repos\tests\benchmarkfilestream1\bin\Release\net10.0\BenchmarkFileStream-DefaultJob-1
+// command took 1.17 sec and exited with 0
+// start dotnet  build -c Release --no-restore --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true /p:ArtifactsPath="C:\Users\kasprowk\Repos\tests\benchmarkfilestream1\bin\Release\net10.0\BenchmarkFileStream-DefaultJob-1/" /p:OutDir="C:\Users\kasprowk\Repos\tests\benchmarkfilestream1\bin\Release\net10.0\BenchmarkFileStream-DefaultJob-1\bin\Release\net10.0/" /p:OutputPath="C:\Users\kasprowk\Repos\tests\benchmarkfilestream1\bin\Release\net10.0\BenchmarkFileStream-DefaultJob-1\bin\Release\net10.0/" /p:PublishDir="C:\Users\kasprowk\Repos\tests\benchmarkfilestream1\bin\Release\net10.0\BenchmarkFileStream-DefaultJob-1\publish/" --output "C:\Users\kasprowk\Repos\tests\benchmarkfilestream1\bin\Release\net10.0\BenchmarkFileStream-DefaultJob-1\bin\Release\net10.0/" in C:\Users\kasprowk\Repos\tests\benchmarkfilestream1\bin\Release\net10.0\BenchmarkFileStream-DefaultJob-1
+// command took 5.37 sec and exited with 0
+// ***** Done, took 00:00:06 (6.6 sec)   *****
+// Found 2 benchmarks:
+//   FileStreamBenchmark.'Open stream, check size, read data': DefaultJob
+//   FileStreamBenchmark.'Open, check size, close, then reopen and read': DefaultJob
+
+Setup power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: High performance)
+// **************************
+// Benchmark: FileStreamBenchmark.'Open stream, check size, read data': DefaultJob
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet BenchmarkFileStream-DefaultJob-1.dll --anonymousPipes 1456 1412 --benchmarkName BenchmarkFileStream.FileStreamBenchmark.OpenCheckAndRead --job Default --benchmarkId 0 in C:\Users\kasprowk\Repos\tests\benchmarkfilestream1\bin\Release\net10.0\BenchmarkFileStream-DefaultJob-1\bin\Release\net10.0
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 10.0.1 (10.0.1, 10.0.125.57005), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: DefaultJob
+
+OverheadJitting  1: 1 op, 162900.00 ns, 162.9000 us/op
+WorkloadJitting  1: 1 op, 1185600.00 ns, 1.1856 ms/op
+
+OverheadJitting  2: 16 op, 395500.00 ns, 24.7188 us/op
+WorkloadJitting  2: 16 op, 11045400.00 ns, 690.3375 us/op
+
+WorkloadPilot    1: 16 op, 11011500.00 ns, 688.2188 us/op
+WorkloadPilot    2: 32 op, 20954200.00 ns, 654.8188 us/op
+WorkloadPilot    3: 64 op, 40968300.00 ns, 640.1297 us/op
+WorkloadPilot    4: 128 op, 80540400.00 ns, 629.2219 us/op
+WorkloadPilot    5: 256 op, 157249100.00 ns, 614.2543 us/op
+WorkloadPilot    6: 512 op, 352606300.00 ns, 688.6842 us/op
+WorkloadPilot    7: 1024 op, 668324100.00 ns, 652.6603 us/op
+
+OverheadWarmup   1: 1024 op, 7100.00 ns, 6.9336 ns/op
+OverheadWarmup   2: 1024 op, 4600.00 ns, 4.4922 ns/op
+OverheadWarmup   3: 1024 op, 4700.00 ns, 4.5898 ns/op
+OverheadWarmup   4: 1024 op, 4400.00 ns, 4.2969 ns/op
+OverheadWarmup   5: 1024 op, 4400.00 ns, 4.2969 ns/op
+OverheadWarmup   6: 1024 op, 4300.00 ns, 4.1992 ns/op
+
+OverheadActual   1: 1024 op, 7900.00 ns, 7.7148 ns/op
+OverheadActual   2: 1024 op, 4500.00 ns, 4.3945 ns/op
+OverheadActual   3: 1024 op, 4500.00 ns, 4.3945 ns/op
+OverheadActual   4: 1024 op, 4500.00 ns, 4.3945 ns/op
+OverheadActual   5: 1024 op, 4400.00 ns, 4.2969 ns/op
+OverheadActual   6: 1024 op, 4400.00 ns, 4.2969 ns/op
+OverheadActual   7: 1024 op, 4600.00 ns, 4.4922 ns/op
+OverheadActual   8: 1024 op, 4500.00 ns, 4.3945 ns/op
+OverheadActual   9: 1024 op, 4200.00 ns, 4.1016 ns/op
+OverheadActual  10: 1024 op, 4300.00 ns, 4.1992 ns/op
+OverheadActual  11: 1024 op, 4200.00 ns, 4.1016 ns/op
+OverheadActual  12: 1024 op, 4500.00 ns, 4.3945 ns/op
+OverheadActual  13: 1024 op, 4400.00 ns, 4.2969 ns/op
+OverheadActual  14: 1024 op, 4400.00 ns, 4.2969 ns/op
+OverheadActual  15: 1024 op, 4400.00 ns, 4.2969 ns/op
+
+WorkloadWarmup   1: 1024 op, 681127900.00 ns, 665.1640 us/op
+WorkloadWarmup   2: 1024 op, 714956600.00 ns, 698.1998 us/op
+WorkloadWarmup   3: 1024 op, 735566700.00 ns, 718.3269 us/op
+WorkloadWarmup   4: 1024 op, 626038300.00 ns, 611.3655 us/op
+WorkloadWarmup   5: 1024 op, 610467900.00 ns, 596.1601 us/op
+WorkloadWarmup   6: 1024 op, 618891500.00 ns, 604.3862 us/op
+WorkloadWarmup   7: 1024 op, 615046500.00 ns, 600.6313 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1024 op, 606015100.00 ns, 591.8116 us/op
+WorkloadActual   2: 1024 op, 605687600.00 ns, 591.4918 us/op
+WorkloadActual   3: 1024 op, 602996800.00 ns, 588.8641 us/op
+WorkloadActual   4: 1024 op, 598016200.00 ns, 584.0002 us/op
+WorkloadActual   5: 1024 op, 615408800.00 ns, 600.9852 us/op
+WorkloadActual   6: 1024 op, 609361100.00 ns, 595.0792 us/op
+WorkloadActual   7: 1024 op, 619690600.00 ns, 605.1666 us/op
+WorkloadActual   8: 1024 op, 638490500.00 ns, 623.5259 us/op
+WorkloadActual   9: 1024 op, 607333900.00 ns, 593.0995 us/op
+WorkloadActual  10: 1024 op, 616900600.00 ns, 602.4420 us/op
+WorkloadActual  11: 1024 op, 610431800.00 ns, 596.1248 us/op
+WorkloadActual  12: 1024 op, 609416600.00 ns, 595.1334 us/op
+WorkloadActual  13: 1024 op, 604746500.00 ns, 590.5728 us/op
+WorkloadActual  14: 1024 op, 604129300.00 ns, 589.9700 us/op
+WorkloadActual  15: 1024 op, 596317400.00 ns, 582.3412 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1024 op, 606010700.00 ns, 591.8073 us/op
+WorkloadResult   2: 1024 op, 605683200.00 ns, 591.4875 us/op
+WorkloadResult   3: 1024 op, 602992400.00 ns, 588.8598 us/op
+WorkloadResult   4: 1024 op, 598011800.00 ns, 583.9959 us/op
+WorkloadResult   5: 1024 op, 615404400.00 ns, 600.9809 us/op
+WorkloadResult   6: 1024 op, 609356700.00 ns, 595.0749 us/op
+WorkloadResult   7: 1024 op, 619686200.00 ns, 605.1623 us/op
+WorkloadResult   8: 1024 op, 607329500.00 ns, 593.0952 us/op
+WorkloadResult   9: 1024 op, 616896200.00 ns, 602.4377 us/op
+WorkloadResult  10: 1024 op, 610427400.00 ns, 596.1205 us/op
+WorkloadResult  11: 1024 op, 609412200.00 ns, 595.1291 us/op
+WorkloadResult  12: 1024 op, 604742100.00 ns, 590.5685 us/op
+WorkloadResult  13: 1024 op, 604124900.00 ns, 589.9657 us/op
+WorkloadResult  14: 1024 op, 596313000.00 ns, 582.3369 us/op
+// GC:  341 341 341 1074506224 1024
+// Threading:  0 0 1024
+
+// AfterAll
+// Benchmark Process 16748 has exited with code 0.
+
+Mean = 593.359 μs, StdErr = 1.736 μs (0.29%), N = 14, StdDev = 6.494 μs
+Min = 582.337 μs, Q1 = 590.116 μs, Median = 592.451 μs, Q3 = 595.873 μs, Max = 605.162 μs
+IQR = 5.756 μs, LowerFence = 581.482 μs, UpperFence = 604.507 μs
+ConfidenceInterval = [586.033 μs; 600.684 μs] (CI 99.9%), Margin = 7.326 μs (1.23% of Mean)
+Skewness = 0.14, Kurtosis = 2.12, MValue = 2
+
+// ** Remained 1 (50,0%) benchmark(s) to run. Estimated finish 2026-01-07 19:11 (0h 0m from now) **
+Setup power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: High performance)
+// **************************
+// Benchmark: FileStreamBenchmark.'Open, check size, close, then reopen and read': DefaultJob
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet BenchmarkFileStream-DefaultJob-1.dll --anonymousPipes 1412 1452 --benchmarkName BenchmarkFileStream.FileStreamBenchmark.OpenCheckCloseReopenAndRead --job Default --benchmarkId 1 in C:\Users\kasprowk\Repos\tests\benchmarkfilestream1\bin\Release\net10.0\BenchmarkFileStream-DefaultJob-1\bin\Release\net10.0
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 10.0.1 (10.0.1, 10.0.125.57005), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: DefaultJob
+
+OverheadJitting  1: 1 op, 195400.00 ns, 195.4000 us/op
+WorkloadJitting  1: 1 op, 1880100.00 ns, 1.8801 ms/op
+
+OverheadJitting  2: 16 op, 360700.00 ns, 22.5438 us/op
+WorkloadJitting  2: 16 op, 15656300.00 ns, 978.5188 us/op
+
+WorkloadPilot    1: 16 op, 14441900.00 ns, 902.6188 us/op
+WorkloadPilot    2: 32 op, 25380000.00 ns, 793.1250 us/op
+WorkloadPilot    3: 64 op, 51332500.00 ns, 802.0703 us/op
+WorkloadPilot    4: 128 op, 94215000.00 ns, 736.0547 us/op
+WorkloadPilot    5: 256 op, 193944200.00 ns, 757.5945 us/op
+WorkloadPilot    6: 512 op, 374961000.00 ns, 732.3457 us/op
+WorkloadPilot    7: 1024 op, 760827800.00 ns, 742.9959 us/op
+
+OverheadWarmup   1: 1024 op, 6200.00 ns, 6.0547 ns/op
+OverheadWarmup   2: 1024 op, 3900.00 ns, 3.8086 ns/op
+OverheadWarmup   3: 1024 op, 3900.00 ns, 3.8086 ns/op
+OverheadWarmup   4: 1024 op, 4100.00 ns, 4.0039 ns/op
+OverheadWarmup   5: 1024 op, 4900.00 ns, 4.7852 ns/op
+OverheadWarmup   6: 1024 op, 4600.00 ns, 4.4922 ns/op
+OverheadWarmup   7: 1024 op, 8000.00 ns, 7.8125 ns/op
+
+OverheadActual   1: 1024 op, 4000.00 ns, 3.9063 ns/op
+OverheadActual   2: 1024 op, 3900.00 ns, 3.8086 ns/op
+OverheadActual   3: 1024 op, 4200.00 ns, 4.1016 ns/op
+OverheadActual   4: 1024 op, 4300.00 ns, 4.1992 ns/op
+OverheadActual   5: 1024 op, 4100.00 ns, 4.0039 ns/op
+OverheadActual   6: 1024 op, 4100.00 ns, 4.0039 ns/op
+OverheadActual   7: 1024 op, 4000.00 ns, 3.9063 ns/op
+OverheadActual   8: 1024 op, 4000.00 ns, 3.9063 ns/op
+OverheadActual   9: 1024 op, 3900.00 ns, 3.8086 ns/op
+OverheadActual  10: 1024 op, 3900.00 ns, 3.8086 ns/op
+OverheadActual  11: 1024 op, 4200.00 ns, 4.1016 ns/op
+OverheadActual  12: 1024 op, 5200.00 ns, 5.0781 ns/op
+OverheadActual  13: 1024 op, 6300.00 ns, 6.1523 ns/op
+OverheadActual  14: 1024 op, 4100.00 ns, 4.0039 ns/op
+OverheadActual  15: 1024 op, 4000.00 ns, 3.9063 ns/op
+
+WorkloadWarmup   1: 1024 op, 741632900.00 ns, 724.2509 us/op
+WorkloadWarmup   2: 1024 op, 738258500.00 ns, 720.9556 us/op
+WorkloadWarmup   3: 1024 op, 755816700.00 ns, 738.1022 us/op
+WorkloadWarmup   4: 1024 op, 746665300.00 ns, 729.1653 us/op
+WorkloadWarmup   5: 1024 op, 745063900.00 ns, 727.6015 us/op
+WorkloadWarmup   6: 1024 op, 746524800.00 ns, 729.0281 us/op
+WorkloadWarmup   7: 1024 op, 772196100.00 ns, 754.0978 us/op
+WorkloadWarmup   8: 1024 op, 969311200.00 ns, 946.5930 us/op
+WorkloadWarmup   9: 1024 op, 745655800.00 ns, 728.1795 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1024 op, 748274500.00 ns, 730.7368 us/op
+WorkloadActual   2: 1024 op, 765195200.00 ns, 747.2609 us/op
+WorkloadActual   3: 1024 op, 735062700.00 ns, 717.8347 us/op
+WorkloadActual   4: 1024 op, 734906200.00 ns, 717.6818 us/op
+WorkloadActual   5: 1024 op, 789825800.00 ns, 771.3143 us/op
+WorkloadActual   6: 1024 op, 738602400.00 ns, 721.2914 us/op
+WorkloadActual   7: 1024 op, 748790500.00 ns, 731.2407 us/op
+WorkloadActual   8: 1024 op, 772672600.00 ns, 754.5631 us/op
+WorkloadActual   9: 1024 op, 735035400.00 ns, 717.8080 us/op
+WorkloadActual  10: 1024 op, 755629200.00 ns, 737.9191 us/op
+WorkloadActual  11: 1024 op, 751573800.00 ns, 733.9588 us/op
+WorkloadActual  12: 1024 op, 726208200.00 ns, 709.1877 us/op
+WorkloadActual  13: 1024 op, 758924500.00 ns, 741.1372 us/op
+WorkloadActual  14: 1024 op, 742193900.00 ns, 724.7987 us/op
+WorkloadActual  15: 1024 op, 734998800.00 ns, 717.7723 us/op
+WorkloadActual  16: 1024 op, 751489000.00 ns, 733.8760 us/op
+WorkloadActual  17: 1024 op, 749251200.00 ns, 731.6906 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1024 op, 748270400.00 ns, 730.7328 us/op
+WorkloadResult   2: 1024 op, 765191100.00 ns, 747.2569 us/op
+WorkloadResult   3: 1024 op, 735058600.00 ns, 717.8307 us/op
+WorkloadResult   4: 1024 op, 734902100.00 ns, 717.6778 us/op
+WorkloadResult   5: 1024 op, 738598300.00 ns, 721.2874 us/op
+WorkloadResult   6: 1024 op, 748786400.00 ns, 731.2367 us/op
+WorkloadResult   7: 1024 op, 772668500.00 ns, 754.5591 us/op
+WorkloadResult   8: 1024 op, 735031300.00 ns, 717.8040 us/op
+WorkloadResult   9: 1024 op, 755625100.00 ns, 737.9151 us/op
+WorkloadResult  10: 1024 op, 751569700.00 ns, 733.9548 us/op
+WorkloadResult  11: 1024 op, 726204100.00 ns, 709.1837 us/op
+WorkloadResult  12: 1024 op, 758920400.00 ns, 741.1332 us/op
+WorkloadResult  13: 1024 op, 742189800.00 ns, 724.7947 us/op
+WorkloadResult  14: 1024 op, 734994700.00 ns, 717.7683 us/op
+WorkloadResult  15: 1024 op, 751484900.00 ns, 733.8720 us/op
+WorkloadResult  16: 1024 op, 749247100.00 ns, 731.6866 us/op
+// GC:  341 341 341 1075055088 1024
+// Threading:  0 0 1024
+
+// AfterAll
+// Benchmark Process 42088 has exited with code 0.
+
+Mean = 729.293 μs, StdErr = 3.062 μs (0.42%), N = 16, StdDev = 12.247 μs
+Min = 709.184 μs, Q1 = 717.824 μs, Median = 730.985 μs, Q3 = 734.945 μs, Max = 754.559 μs
+IQR = 17.121 μs, LowerFence = 692.143 μs, UpperFence = 760.626 μs
+ConfidenceInterval = [716.824 μs; 741.763 μs] (CI 99.9%), Margin = 12.469 μs (1.71% of Mean)
+Skewness = 0.33, Kurtosis = 2.16, MValue = 2
+
+// ** Remained 0 (0,0%) benchmark(s) to run. Estimated finish 2026-01-07 19:11 (0h 0m from now) **
+Successfully reverted power plan (GUID: 381b4222-f694-41f0-9685-ff5bb260df2e FriendlyName: Balanced)
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  BenchmarkDotNet.Artifacts\results\BenchmarkFileStream.FileStreamBenchmark-report.csv
+  BenchmarkDotNet.Artifacts\results\BenchmarkFileStream.FileStreamBenchmark-report-github.md
+  BenchmarkDotNet.Artifacts\results\BenchmarkFileStream.FileStreamBenchmark-report.html
+
+// * Detailed results *
+FileStreamBenchmark.'Open stream, check size, read data': DefaultJob
+Runtime = .NET 10.0.1 (10.0.1, 10.0.125.57005), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 593.359 μs, StdErr = 1.736 μs (0.29%), N = 14, StdDev = 6.494 μs
+Min = 582.337 μs, Q1 = 590.116 μs, Median = 592.451 μs, Q3 = 595.873 μs, Max = 605.162 μs
+IQR = 5.756 μs, LowerFence = 581.482 μs, UpperFence = 604.507 μs
+ConfidenceInterval = [586.033 μs; 600.684 μs] (CI 99.9%), Margin = 7.326 μs (1.23% of Mean)
+Skewness = 0.14, Kurtosis = 2.12, MValue = 2
+-------------------- Histogram --------------------
+[578.801 μs ; 608.699 μs) | @@@@@@@@@@@@@@
+---------------------------------------------------
+
+FileStreamBenchmark.'Open, check size, close, then reopen and read': DefaultJob
+Runtime = .NET 10.0.1 (10.0.1, 10.0.125.57005), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 729.293 μs, StdErr = 3.062 μs (0.42%), N = 16, StdDev = 12.247 μs
+Min = 709.184 μs, Q1 = 717.824 μs, Median = 730.985 μs, Q3 = 734.945 μs, Max = 754.559 μs
+IQR = 17.121 μs, LowerFence = 692.143 μs, UpperFence = 760.626 μs
+ConfidenceInterval = [716.824 μs; 741.763 μs] (CI 99.9%), Margin = 12.469 μs (1.71% of Mean)
+Skewness = 0.33, Kurtosis = 2.16, MValue = 2
+-------------------- Histogram --------------------
+[702.805 μs ; 728.574 μs) | @@@@@@@
+[728.574 μs ; 758.417 μs) | @@@@@@@@@
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.15.8, Windows 11 (10.0.22631.6345/23H2/2023Update/SunValley3)
+Intel Xeon W-11955M CPU 2.60GHz (Max: 2.61GHz), 1 CPU, 16 logical and 8 physical cores
+.NET SDK 10.0.101
+  [Host]     : .NET 10.0.1 (10.0.1, 10.0.125.57005), X64 RyuJIT x86-64-v4
+  DefaultJob : .NET 10.0.1 (10.0.1, 10.0.125.57005), X64 RyuJIT x86-64-v4
+
+
+| Method                                          | Mean     | Error    | StdDev   | Gen0     | Completed Work Items | Lock Contentions | Gen1     | Gen2     | Allocated |
+|------------------------------------------------ |---------:|---------:|---------:|---------:|---------------------:|-----------------:|---------:|---------:|----------:|
+| 'Open stream, check size, read data'            | 593.4 μs |  7.33 μs |  6.49 μs | 333.0078 |                    - |                - | 333.0078 | 333.0078 |      1 MB |
+| 'Open, check size, close, then reopen and read' | 729.3 μs | 12.47 μs | 12.25 μs | 333.0078 |                    - |                - | 333.0078 | 333.0078 |      1 MB |
+
+// * Hints *
+Outliers
+  FileStreamBenchmark.'Open stream, check size, read data': Default            -> 1 outlier  was  removed (623.53 μs)
+  FileStreamBenchmark.'Open, check size, close, then reopen and read': Default -> 1 outlier  was  removed (771.31 μs)
+
+// * Legends *
+  Mean                 : Arithmetic mean of all measurements
+  Error                : Half of 99.9% confidence interval
+  StdDev               : Standard deviation of all measurements
+  Gen0                 : GC Generation 0 collects per 1000 operations
+  Completed Work Items : The number of work items that have been processed in ThreadPool (per single operation)
+  Lock Contentions     : The number of times there was contention upon trying to take a Monitor's lock (per single operation)
+  Gen1                 : GC Generation 1 collects per 1000 operations
+  Gen2                 : GC Generation 2 collects per 1000 operations
+  Allocated            : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  1 μs                 : 1 Microsecond (0.000001 sec)
+
+// * Diagnostic Output - ThreadingDiagnoser *
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:00:38 (38.39 sec), executed benchmarks: 2
+
+Global total time: 00:00:45 (45.6 sec), executed benchmarks: 2
+// * Artifacts cleanup *
+Artifacts cleanup is finished
